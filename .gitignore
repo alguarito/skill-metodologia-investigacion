@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.zip
+# Nunca subir trabajos reales
+*.docx
+*.pdf
+*.odt

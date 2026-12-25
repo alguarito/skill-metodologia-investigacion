@@ -1,0 +1,12 @@
+{
+  "name": "metodologia-investigacion",
+  "owner": { "name": "Alvaro Cardenas Orozco" },
+  "metadata": { "description": "Skill de metodología de la investigación en español" },
+  "plugins": [
+    {
+      "name": "metodologia-investigacion",
+      "source": "./",
+      "description": "Diseña, audita y explica la metodología de una investigación cuantitativa, cualitativa o mixta."
+    }
+  ]
+}

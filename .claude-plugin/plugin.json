@@ -1,0 +1,10 @@
+{
+  "name": "metodologia-investigacion",
+  "version": "1.0.0",
+  "description": "Skill en español para diseñar, auditar y explicar la metodología de una investigación cuantitativa, cualitativa o mixta.",
+  "author": { "name": "Alvaro Cardenas Orozco", "url": "https://alvarocardenasorozco.com" },
+  "homepage": "https://github.com/alguarito/skill-metodologia-investigacion",
+  "repository": "https://github.com/alguarito/skill-metodologia-investigacion",
+  "license": "CC-BY-SA-4.0 AND MIT",
+  "keywords": ["metodología", "investigación", "tesis", "español", "research-methods"]
+}
